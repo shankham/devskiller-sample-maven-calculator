@@ -1,0 +1,23 @@
+name: My GAP workflow
+on: [push, issues, pull_request]
+jobs:
+  build: 
+     runs-on: ubuntu-latest
+     steps:
+        name: print my build
+        run: echo 'current build'
+
+  test:
+    runs-on: windows-latest
+    steps:
+       name: print test - chrome
+       run: echo 'test in chrome'
+       name: print test - edge
+       run: echo 'test in edge'
+  deploy:
+    runs-on: ubuntu-latest
+
+
+
+
+       
